@@ -16,3 +16,4 @@
 - 2026-11-19 · /vendre-maison-woluwe-saint-pierre-2026/ · /en/sell-house-woluwe-saint-pierre-2026/ · /nl/huis-verkopen-sint-pieters-woluwe-2026/ · commune · Woluwe-Saint-Pierre · notaire.be bilan Bruxelles 2025
 - 2026-11-23 · /vendre-bien-loue-bruxelles/ · /en/sell-rented-property-brussels/ · /nl/verhuurde-woning-verkopen-brussel/ · seller situation · vendre un bien loué (droit de préférence du locataire) · be.brussels, notaire.be
 - 2026-11-26 · /vendre-maison-divorce-separation-bruxelles/ · /en/sell-house-divorce-separation-brussels/ · /nl/woning-verkopen-scheiding-brussel/ · seller situation · divorce / séparation · notaire.be (maison familiale en cas de séparation)
+- 2026-11-30 · /vendre-maison-forest-2026/ · /en/sell-house-forest-2026/ · /nl/huis-verkopen-vorst-2026/ · commune · Forest · notaire.be bilan Bruxelles 2025, baromètre T3 2026

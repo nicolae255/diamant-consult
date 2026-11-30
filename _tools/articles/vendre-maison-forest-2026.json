@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-30",
+  "read_min": 5,
+  "image": "img/banque/facade-brique-fenetres.webp",
+  "sources": [
+    {
+      "name": "notaire.be · L'immobilier à Bruxelles en 2025 (bilan des notaires, 04/02/2026)",
+      "url": "https://www.notaire.be/actualites/limmobilier-bruxelles-en-2025"
+    },
+    {
+      "name": "notaire.be · Immobilier du 3e trimestre 2026 (baromètre des notaires, 13/10/2026)",
+      "url": "https://www.notaire.be/actualites/immobilier-du-3e-trimestre-2026-le-marche-se-rafraichit-la-moyenne-des-prix-en-hausse"
+    }
+  ],
+  "fr": {
+    "slug": "vendre-maison-forest-2026",
+    "seo_title": "Vendre sa maison à Forest en 2026 : prix et acheteurs · Diamant Consult",
+    "description": "Maison à 553 500 €, appartement à 280 000 € : prix médians 2025 à Forest, profil des acheteurs et coût de la vente à 2 % HTVA tout compris.",
+    "h1": "Vendre sa maison à Forest en 2026 :<br><span style=\"color: var(--mute);\">prix, acheteurs, démarches.</span>",
+    "hero_sub": "Forest attire surtout des couples bruxellois. Voici les chiffres des notaires pour la commune et ce qu'ils signifient si vous pensez à vendre votre maison ou votre appartement.",
+    "breadcrumb": "Vendre à Forest 2026",
+    "category": "Guide vendeur",
+    "image_alt": "Façade en brique de maisons anciennes, illustration pour vendre une maison à Forest",
+    "card_title": "Vendre sa maison à Forest en 2026 : prix, acheteurs, démarches",
+    "card_excerpt": "Maison à 553 500 €, appartement à 280 000 € : les prix médians 2025 des notaires à Forest et ce qu'ils changent pour un vendeur.",
+    "summary": [
+      "En 2025, le prix médian d'une maison à Forest était de 553 500 € (+3,5 %), contre 510 000 € pour la Région bruxelloise.",
+      "Le prix médian d'un appartement à Forest atteignait 280 000 € en 2025, en recul de 3,3 % sur un an (médiane régionale : 265 000 €).",
+      "86,2 % des maisons de Forest sont achetées par des couples et 88,1 % des appartements par des personnes déjà domiciliées à Bruxelles.",
+      "Avec Diamant Consult, la vente coûte 2 % HTVA, tout compris, soit 11 070 € HTVA sur une maison vendue 553 500 €."
+    ],
+    "faq": [
+      {
+        "q": "Quel est le prix d'une maison à Forest en 2026 ?",
+        "a": "Selon le bilan 2025 des notaires, le prix médian d'une maison à Forest est de 553 500 € (+3,5 % sur un an, +25,8 % sur cinq ans). Le prix de votre bien dépend de la rue, de l'état et du PEB."
+      },
+      {
+        "q": "Combien coûte la vente d'une maison à Forest avec Diamant Consult ?",
+        "a": "La commission est de 2 % HTVA, tout compris, soit 11 070 € HTVA sur une maison vendue 553 500 €. Le premier rendez-vous est gratuit et sans engagement."
+      },
+      {
+        "q": "Qui achète une maison à Forest ?",
+        "a": "D'après notaire.be, 86,2 % des maisons de Forest sont achetées par des couples, et 88,1 % des appartements par des personnes qui habitent déjà à Bruxelles."
+      },
+      {
+        "q": "Quels documents faut-il pour vendre à Forest ?",
+        "a": "Un certificat PEB valable, l'attestation du sol, les renseignements urbanistiques et les documents de propriété. Le notaire se charge ensuite de l'acte."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-forest-2026.fr.html"
+  },
+  "en": {
+    "slug": "sell-house-forest-2026",
+    "seo_title": "Sell your house in Forest in 2026: prices and buyers · Diamant Consult",
+    "description": "House at €553,500, apartment at €280,000: 2025 median prices in Forest, who the buyers are, and the cost of selling at 2% excl. VAT all-inclusive.",
+    "h1": "Selling your house in Forest in 2026:<br><span style=\"color: var(--mute);\">prices, buyers, steps.</span>",
+    "hero_sub": "Forest mostly attracts Brussels couples. Here are the notaries' figures for the commune and what they mean if you are thinking of selling your house or apartment.",
+    "breadcrumb": "Selling in Forest 2026",
+    "category": "Seller guide",
+    "image_alt": "Brick facade of older houses, illustration for selling a house in Forest",
+    "card_title": "Selling your house in Forest in 2026: prices, buyers, steps",
+    "card_excerpt": "House at €553,500, apartment at €280,000: the notaries' 2025 median prices in Forest and what they mean for a seller.",
+    "summary": [
+      "In 2025, the median house price in Forest was €553,500 (+3.5%), against €510,000 for the Brussels Region.",
+      "The median apartment price in Forest reached €280,000 in 2025, down 3.3% over one year (regional median: €265,000).",
+      "86.2% of houses in Forest are bought by couples and 88.1% of apartments by people already living in Brussels.",
+      "With Diamant Consult, selling costs 2% excl. VAT, all-inclusive: €11,070 excl. VAT on a house sold for €553,500."
+    ],
+    "faq": [
+      {
+        "q": "What is a house worth in Forest in 2026?",
+        "a": "According to the notaries' 2025 review, the median house price in Forest is €553,500 (+3.5% over one year, +25.8% over five years). Your own price depends on the street, condition and EPC."
+      },
+      {
+        "q": "How much does selling a house in Forest cost with Diamant Consult?",
+        "a": "The commission is 2% excl. VAT, all-inclusive: €11,070 excl. VAT on a house sold for €553,500. The first meeting is free and without obligation."
+      },
+      {
+        "q": "Who buys houses in Forest?",
+        "a": "According to notaire.be, 86.2% of houses in Forest are bought by couples, and 88.1% of apartments by people already living in Brussels."
+      },
+      {
+        "q": "Which documents do I need to sell in Forest?",
+        "a": "A valid EPC certificate, the soil certificate, the urban planning information and the ownership documents. The notary then handles the deed."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-forest-2026.en.html"
+  },
+  "nl": {
+    "slug": "huis-verkopen-vorst-2026",
+    "seo_title": "Huis verkopen in Vorst in 2026: prijzen en kopers · Diamant Consult",
+    "description": "Huis aan € 553.500, appartement aan € 280.000: mediane prijzen 2025 in Vorst, profiel van de kopers en verkoopkost aan 2% excl. btw alles inbegrepen.",
+    "h1": "Uw huis verkopen in Vorst in 2026:<br><span style=\"color: var(--mute);\">prijzen, kopers, stappen.</span>",
+    "hero_sub": "Vorst trekt vooral Brusselse koppels aan. Dit zijn de cijfers van de notarissen voor de gemeente en wat ze betekenen als u overweegt uw huis of appartement te verkopen.",
+    "breadcrumb": "Verkopen in Vorst 2026",
+    "category": "Verkopersgids",
+    "image_alt": "Bakstenen gevel van oudere huizen, illustratie voor een huis verkopen in Vorst",
+    "card_title": "Uw huis verkopen in Vorst in 2026: prijzen, kopers, stappen",
+    "card_excerpt": "Huis aan € 553.500, appartement aan € 280.000: de mediane prijzen 2025 van de notarissen in Vorst en wat ze betekenen voor een verkoper.",
+    "summary": [
+      "In 2025 bedroeg de mediane huizenprijs in Vorst € 553.500 (+3,5%), tegenover € 510.000 voor het Brusselse Gewest.",
+      "De mediane appartementsprijs in Vorst bedroeg in 2025 € 280.000, een daling van 3,3% op een jaar (regionale mediaan: € 265.000).",
+      "86,2% van de huizen in Vorst wordt gekocht door koppels en 88,1% van de appartementen door mensen die al in Brussel wonen.",
+      "Met Diamant Consult kost verkopen 2% excl. btw, alles inbegrepen: € 11.070 excl. btw op een huis dat voor € 553.500 verkocht wordt."
+    ],
+    "faq": [
+      {
+        "q": "Hoeveel is een huis in Vorst waard in 2026?",
+        "a": "Volgens de jaarbalans 2025 van de notarissen bedraagt de mediane huizenprijs in Vorst € 553.500 (+3,5% op een jaar, +25,8% op vijf jaar). Uw eigen prijs hangt af van de straat, de staat en het EPB."
+      },
+      {
+        "q": "Hoeveel kost een huis verkopen in Vorst met Diamant Consult?",
+        "a": "De commissie bedraagt 2% excl. btw, alles inbegrepen: € 11.070 excl. btw op een huis dat voor € 553.500 verkocht wordt. Het eerste gesprek is gratis en vrijblijvend."
+      },
+      {
+        "q": "Wie koopt huizen in Vorst?",
+        "a": "Volgens notaire.be worden 86,2% van de huizen in Vorst gekocht door koppels en 88,1% van de appartementen door mensen die al in Brussel wonen."
+      },
+      {
+        "q": "Welke documenten heb ik nodig om in Vorst te verkopen?",
+        "a": "Een geldig EPB-attest, het bodemattest, de stedenbouwkundige inlichtingen en de eigendomsdocumenten. De notaris zorgt daarna voor de akte."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-forest-2026.nl.html"
+  }
+}
