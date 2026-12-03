@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-03",
+  "read_min": 6,
+  "image": "img/banque/chantier-maison.webp",
+  "sources": [
+    {
+      "name": "notaire.be · Bruxelles : certificats PEB, un nouveau passeport pour les bâtiments mis en vente",
+      "url": "https://www.notaire.be/actualites/bruxelles-certificats-peb-un-nouveau-passeport-pour-les-batiments-mis-en-vente"
+    },
+    {
+      "name": "notaire.be · Rénovation à Bruxelles : objectif zéro passoire énergétique (28/02/2024)",
+      "url": "https://www.notaire.be/actualites/renovation-bruxelles-objectif-zero-passoire-energetique"
+    },
+    {
+      "name": "Bruxelles Environnement · Fin programmée des passoires énergétiques (23/02/2024)",
+      "url": "https://environnement.brussels/citoyen/news/2024/fin-programmee-des-passoires-energetiques"
+    }
+  ],
+  "fr": {
+    "slug": "vendre-maison-a-renover-bruxelles-2026",
+    "seo_title": "Vendre une maison à rénover à Bruxelles 2026 : PEB et prix · Diamant Consult",
+    "description": "Vendre une maison ou un appartement à rénover à Bruxelles en 2026 : faut-il faire des travaux, que dit le PEB (2033), comment fixer le prix. Guide vendeur.",
+    "h1": "Vendre une maison à rénover à Bruxelles en 2026 :<br><span style=\"color: var(--mute);\">PEB, travaux et prix.</span>",
+    "hero_sub": "Rénover avant de vendre ou vendre en l'état ? Ce que prévoient les règles bruxelloises sur le PEB, ce que cela change pour votre prix et comment aborder la vente d'un bien à rafraîchir.",
+    "breadcrumb": "Vendre une maison à rénover",
+    "category": "Guide vendeur",
+    "image_alt": "Chantier devant une maison à rénover à Bruxelles",
+    "card_title": "Vendre une maison à rénover à Bruxelles en 2026 : PEB, travaux et prix",
+    "card_excerpt": "Faut-il rénover avant de vendre ? Ce que prévoit Bruxelles pour les PEB F et G (2033) et comment fixer le prix d'un bien à rafraîchir.",
+    "summary": [
+      "Pour vendre à Bruxelles, le certificat PEB est obligatoire, mais aucune rénovation ne l'est : on peut vendre un bien en l'état.",
+      "Bruxelles prévoit de ne plus admettre les logements au-delà de 275 kWh/m² par an (classes F et G) à l'horizon 2033, sauf dérogation.",
+      "Le certificat PEB devient obligatoire pour tous les logements bruxellois en 2030, et le niveau C est visé en 2045.",
+      "Le prix d'un bien à rénover se fixe d'après les ventes comparables du quartier, moins le coût réaliste des travaux.",
+      "Diamant Consult vend à 2 % HTVA, tout compris, avec un premier rendez-vous gratuit et sans engagement pour fixer le prix."
+    ],
+    "faq": [
+      {
+        "q": "Peut-on vendre une maison à rénover à Bruxelles sans faire de travaux ?",
+        "a": "Oui. Le vendeur doit fournir un certificat PEB valable dix ans, mais il n'est pas obligé de rénover pour vendre. Le prix doit en revanche tenir compte des travaux à prévoir."
+      },
+      {
+        "q": "Que se passe-t-il si je n'ai pas de certificat PEB à la vente ?",
+        "a": "La vente n'est pas annulée, mais le notaire doit le signaler à Bruxelles Environnement et le vendeur s'expose à une sanction pénale pouvant être convertie en amende administrative."
+      },
+      {
+        "q": "Les logements PEB F et G seront-ils interdits à Bruxelles ?",
+        "a": "Bruxelles Environnement indique que les logements consommant plus de 275 kWh/m² par an (actuellement les classes F et G) ne seront plus autorisés en 2033, sauf dérogation. Vérifiez la version en vigueur du texte avant de décider."
+      },
+      {
+        "q": "Vaut-il mieux rénover avant de vendre ?",
+        "a": "Pas forcément. Vendre en l'état évite l'avance de fonds et le chantier, à condition de fixer un prix réaliste. Rénover rend le bien plus facile à présenter mais la dépense n'est pas toujours retrouvée dans le prix."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-a-renover-bruxelles-2026.fr.html"
+  },
+  "en": {
+    "slug": "sell-house-needing-renovation-brussels-2026",
+    "seo_title": "Sell a house needing renovation in Brussels 2026: EPC and price · Diamant Consult",
+    "description": "Selling a house or apartment that needs renovation in Brussels in 2026: should you renovate first, what the EPC rules (2033) mean and how to set the price.",
+    "h1": "Selling a house needing renovation in Brussels in 2026:<br><span style=\"color: var(--mute);\">EPC, works and price.</span>",
+    "hero_sub": "Renovate before selling or sell as it is? What the Brussels EPC rules provide, what it changes for your price and how to approach selling a property that needs work.",
+    "breadcrumb": "Sell a house needing renovation",
+    "category": "Seller guide",
+    "image_alt": "Building site in front of a house being renovated in Brussels",
+    "card_title": "Selling a house needing renovation in Brussels in 2026: EPC, works and price",
+    "card_excerpt": "Should you renovate before selling? What Brussels plans for EPC F and G (2033) and how to price a property that needs work.",
+    "summary": [
+      "To sell in Brussels, an EPC (PEB) certificate is mandatory, but renovation is not: you can sell a property as it stands.",
+      "Brussels plans to stop allowing dwellings above 275 kWh/m² a year (classes F and G) by 2033, unless a derogation applies.",
+      "The EPC certificate becomes mandatory for all Brussels dwellings in 2030, and level C is targeted for 2045.",
+      "A property needing renovation is priced from comparable local sales, minus the realistic cost of works.",
+      "Diamant Consult sells for 2% excl. VAT, all-inclusive, with a free first meeting without obligation to set the price."
+    ],
+    "faq": [
+      {
+        "q": "Can I sell a house needing renovation in Brussels without doing any work?",
+        "a": "Yes. The seller must provide an EPC certificate valid for ten years, but does not have to renovate in order to sell. The price should, however, reflect the works needed."
+      },
+      {
+        "q": "What happens if I have no EPC certificate at sale?",
+        "a": "The sale is not cancelled, but the notary must report it to Brussels Environment and the seller faces a criminal penalty that can be converted into an administrative fine."
+      },
+      {
+        "q": "Will EPC F and G homes be banned in Brussels?",
+        "a": "Brussels Environment says dwellings consuming more than 275 kWh/m² a year (currently classes F and G) will no longer be allowed in 2033, unless a derogation applies. Check the version in force before you decide."
+      },
+      {
+        "q": "Is it better to renovate before selling?",
+        "a": "Not necessarily. Selling as it is avoids upfront spending and a building site, provided the price is realistic. Renovating makes the property easier to present but the cost is not always recovered in the price."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-a-renover-bruxelles-2026.en.html"
+  },
+  "nl": {
+    "slug": "huis-te-renoveren-verkopen-brussel-2026",
+    "seo_title": "Huis te renoveren verkopen in Brussel 2026: EPB en prijs · Diamant Consult",
+    "description": "Een huis of appartement te renoveren verkopen in Brussel in 2026: eerst renoveren, wat de EPB-regels (2033) betekenen en hoe u de vraagprijs bepaalt.",
+    "h1": "Huis te renoveren verkopen in Brussel in 2026:<br><span style=\"color: var(--mute);\">EPB, werken en prijs.</span>",
+    "hero_sub": "Eerst renoveren of verkopen zoals het is? Wat de Brusselse EPB-regels bepalen, wat het betekent voor uw prijs en hoe u de verkoop van een woning met werk aanpakt.",
+    "breadcrumb": "Huis te renoveren verkopen",
+    "category": "Verkopersgids",
+    "image_alt": "Werf voor een te renoveren huis in Brussel",
+    "card_title": "Huis te renoveren verkopen in Brussel in 2026: EPB, werken en prijs",
+    "card_excerpt": "Moet u renoveren voor de verkoop? Wat Brussel plant voor EPB F en G (2033) en hoe u een woning met werk prijst.",
+    "summary": [
+      "Om in Brussel te verkopen is een EPB-certificaat verplicht, maar renovatie niet: u kan een woning in de huidige staat verkopen.",
+      "Brussel plant om woningen boven 275 kWh/m² per jaar (klassen F en G) tegen 2033 niet meer toe te laten, behalve met een afwijking.",
+      "Het EPB-certificaat wordt in 2030 verplicht voor alle Brusselse woningen, en niveau C wordt beoogd in 2045.",
+      "Een te renoveren woning wordt geprijsd op basis van vergelijkbare verkopen in de buurt, min de realistische kost van de werken.",
+      "Diamant Consult verkoopt aan 2% excl. btw, alles inbegrepen, met een gratis en vrijblijvende eerste afspraak om de prijs te bepalen."
+    ],
+    "faq": [
+      {
+        "q": "Kan ik in Brussel een te renoveren huis verkopen zonder werken?",
+        "a": "Ja. De verkoper moet een EPB-certificaat bezorgen dat tien jaar geldig is, maar hoeft niet te renoveren om te verkopen. De prijs moet wel rekening houden met de nodige werken."
+      },
+      {
+        "q": "Wat als ik bij de verkoop geen EPB-certificaat heb?",
+        "a": "De verkoop wordt niet ongedaan gemaakt, maar de notaris moet het melden aan Leefmilieu Brussel en de verkoper riskeert een strafrechtelijke sanctie die kan worden omgezet in een administratieve boete."
+      },
+      {
+        "q": "Worden woningen met EPB F en G verboden in Brussel?",
+        "a": "Leefmilieu Brussel stelt dat woningen die meer dan 275 kWh/m² per jaar verbruiken (momenteel klassen F en G) in 2033 niet meer toegelaten zijn, behalve met een afwijking. Controleer de geldende versie voor u beslist."
+      },
+      {
+        "q": "Is het beter te renoveren voor ik verkoop?",
+        "a": "Niet noodzakelijk. Verkopen zoals het is vermijdt voorschotten en een werf, op voorwaarde dat de prijs realistisch is. Renoveren maakt de woning makkelijker te presenteren, maar de kost komt niet altijd terug in de prijs."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-a-renover-bruxelles-2026.nl.html"
+  }
+}

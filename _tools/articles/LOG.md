@@ -17,3 +17,4 @@
 - 2026-11-23 · /vendre-bien-loue-bruxelles/ · /en/sell-rented-property-brussels/ · /nl/verhuurde-woning-verkopen-brussel/ · seller situation · vendre un bien loué (droit de préférence du locataire) · be.brussels, notaire.be
 - 2026-11-26 · /vendre-maison-divorce-separation-bruxelles/ · /en/sell-house-divorce-separation-brussels/ · /nl/woning-verkopen-scheiding-brussel/ · seller situation · divorce / séparation · notaire.be (maison familiale en cas de séparation)
 - 2026-11-30 · /vendre-maison-forest-2026/ · /en/sell-house-forest-2026/ · /nl/huis-verkopen-vorst-2026/ · commune · Forest · notaire.be bilan Bruxelles 2025, baromètre T3 2026
+- 2026-12-03 · /vendre-maison-a-renover-bruxelles-2026/ · /en/sell-house-needing-renovation-brussels-2026/ · /nl/huis-te-renoveren-verkopen-brussel-2026/ · seller situation · bien à rénover, PEB F/G 2033 · notaire.be, Bruxelles Environnement

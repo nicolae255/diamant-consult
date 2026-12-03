@@ -2,17 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.diamantconsult.com/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/facade-brique-fenetres.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/poignee-de-main.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-balcons.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/delai-vente-cles.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/facade-brique-fenetres.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/poignee-de-main.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-balcons.webp</image:loc></image:image>
@@ -55,17 +56,18 @@
   </url>
   <url>
     <loc>https://www.diamantconsult.com/en/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/facade-brique-fenetres.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/poignee-de-main.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-balcons.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/en/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/maquette-maison-cles.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/facade-brique-fenetres.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/poignee-de-main.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-balcons.webp</image:loc></image:image>
@@ -164,6 +166,12 @@
     <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/facade-brique-fenetres.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.diamantconsult.com/en/sell-house-needing-renovation-brussels-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/en/sell-house-schaerbeek-brussels/</loc>
@@ -407,11 +415,11 @@
   </url>
   <url>
     <loc>https://www.diamantconsult.com/nl/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/facade-brique-fenetres.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/poignee-de-main.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-balcons.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/nl/appartement-verkopen-elsene-ukkel/</loc>
@@ -421,9 +429,10 @@
   </url>
   <url>
     <loc>https://www.diamantconsult.com/nl/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/maquette-maison-cles.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/facade-brique-fenetres.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/poignee-de-main.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-balcons.webp</image:loc></image:image>
@@ -462,6 +471,12 @@
     <lastmod>2026-11-14</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/delai-vente-cles.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.diamantconsult.com/nl/huis-te-renoveren-verkopen-brussel-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/nl/huis-verkopen-sint-pieters-woluwe-2026/</loc>
@@ -878,6 +893,12 @@
     <image:image><image:loc>https://www.diamantconsult.com/img/communes/la-hulpe/la-hulpe-immobilier.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/projets/maison-rixensart.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/projets/appart-boitsfort.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.diamantconsult.com/vendre-maison-a-renover-bruxelles-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/chantier-maison.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/vendre-maison-brabant-wallon/</loc>
