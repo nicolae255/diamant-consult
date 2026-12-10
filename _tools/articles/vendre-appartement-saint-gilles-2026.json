@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-10",
+  "read_min": 5,
+  "image": "img/banque/immeuble-brique.webp",
+  "fr": {
+    "slug": "vendre-appartement-saint-gilles-2026",
+    "seo_title": "Vendre un appartement à Saint-Gilles en 2026 : prix et acheteurs · Diamant Consult",
+    "description": "Appartement à Saint-Gilles : 288 500 € de prix médian au 1er semestre 2026, 71 % d'acheteurs célibataires. Prix, documents et frais pour bien vendre.",
+    "h1": "Vendre un appartement à Saint-Gilles en 2026 :<br><span style=\"color: var(--mute);\">prix, acheteurs, documents.</span>",
+    "hero_sub": "Prix médian, profil des acheteurs, documents de copropriété et frais de vente : ce qu'il faut savoir avant de mettre votre appartement en vente à Saint-Gilles.",
+    "breadcrumb": "Vendre un appartement à Saint-Gilles 2026",
+    "category": "Guide vendeur",
+    "image_alt": "Façade d'un immeuble en brique, appartement à vendre à Saint-Gilles",
+    "card_title": "Vendre un appartement à Saint-Gilles en 2026 : prix, acheteurs, documents",
+    "card_excerpt": "Prix médian de 288 500 € au 1er semestre 2026 et 71,1 % d'acheteurs célibataires : ce que les chiffres changent pour un vendeur saint-gillois.",
+    "faq": [
+      {"q": "Quel est le prix d'un appartement à Saint-Gilles en 2026 ?", "a": "Au 1er semestre 2026, le prix médian d'un appartement à Saint-Gilles était de 288 500 € (219 ventes, -2,2 % sur un an), selon Statbel. La moitié des ventes s'est faite entre 206 000 € et 405 000 €."},
+      {"q": "Qui achète un appartement à Saint-Gilles ?", "a": "Principalement des célibataires déjà domiciliés à Bruxelles : 71,1 % des appartements saint-gillois sont achetés par des célibataires et 87,6 % des acheteurs habitent déjà Bruxelles (notaire.be, bilan 2025)."},
+      {"q": "Quels documents faut-il pour vendre un appartement en copropriété ?", "a": "Un PEB valable, l'attestation du sol, les renseignements urbanistiques, les PV des trois dernières assemblées générales, les décomptes de charges et le règlement de copropriété."},
+      {"q": "Combien coûte la vente d'un appartement avec Diamant Consult ?", "a": "2 % HTVA, tout compris, payés uniquement en cas de vente : 5 770 € HTVA pour un appartement vendu 288 500 €. Le premier rendez-vous est gratuit et sans engagement."}
+    ],
+    "body": "_tools/articles/vendre-appartement-saint-gilles-2026.fr.html",
+    "summary": [
+      "Au 1er semestre 2026, le prix médian d'un appartement à Saint-Gilles était de 288 500 € pour 219 ventes (-2,2 % sur un an).",
+      "La moitié des ventes saint-gilloises s'est conclue entre 206 000 € et 405 000 € : la moyenne dit peu, le bien lui-même compte davantage.",
+      "En 2025, 71,1 % des appartements de Saint-Gilles ont été achetés par des célibataires et 87,6 % des acheteurs habitaient déjà Bruxelles.",
+      "Avec Diamant Consult, la vente coûte 2 % HTVA, tout compris, soit 5 770 € HTVA pour un appartement à 288 500 €."
+    ]
+  },
+  "en": {
+    "slug": "sell-apartment-saint-gilles-2026",
+    "seo_title": "Sell an apartment in Saint-Gilles 2026: prices and buyers · Diamant Consult",
+    "description": "Saint-Gilles apartment: €288,500 median price in H1 2026, 71% of buyers are singles. Prices, documents and costs to sell your flat in Brussels.",
+    "h1": "Sell an apartment in Saint-Gilles in 2026:<br><span style=\"color: var(--mute);\">prices, buyers, documents.</span>",
+    "hero_sub": "Median price, buyer profile, co-ownership documents and selling costs: what to know before putting your apartment on the market in Saint-Gilles.",
+    "breadcrumb": "Sell an apartment in Saint-Gilles 2026",
+    "category": "Seller guide",
+    "image_alt": "Brick apartment building facade, flat for sale in Saint-Gilles",
+    "card_title": "Sell an apartment in Saint-Gilles in 2026: prices, buyers, documents",
+    "card_excerpt": "Median price of €288,500 in H1 2026 and 71.1% single buyers: what the figures mean for a Saint-Gilles seller.",
+    "faq": [
+      {"q": "What is an apartment worth in Saint-Gilles in 2026?", "a": "In the first half of 2026, the median apartment price in Saint-Gilles was €288,500 (219 sales, -2.2% year on year), according to Statbel. Half of the sales were between €206,000 and €405,000."},
+      {"q": "Who buys apartments in Saint-Gilles?", "a": "Mainly singles who already live in Brussels: 71.1% of Saint-Gilles apartments are bought by singles and 87.6% of buyers already live in Brussels (notaire.be, 2025 review)."},
+      {"q": "Which documents do you need to sell a co-owned apartment?", "a": "A valid EPC, the soil certificate, urban planning information, the minutes of the last three general meetings, the service charge statements and the co-ownership rules."},
+      {"q": "How much does selling an apartment with Diamant Consult cost?", "a": "2% excl. VAT, all-inclusive, paid only if the property sells: €5,770 excl. VAT on an apartment sold for €288,500. The first meeting is free and without obligation."}
+    ],
+    "body": "_tools/articles/vendre-appartement-saint-gilles-2026.en.html",
+    "summary": [
+      "In the first half of 2026, the median apartment price in Saint-Gilles was €288,500 across 219 sales (-2.2% year on year).",
+      "Half of Saint-Gilles sales closed between €206,000 and €405,000: the average says little, the property itself matters more.",
+      "In 2025, 71.1% of Saint-Gilles apartments were bought by singles and 87.6% of buyers already lived in Brussels.",
+      "With Diamant Consult, selling costs 2% excl. VAT, all-inclusive: €5,770 excl. VAT on an apartment sold for €288,500."
+    ]
+  },
+  "nl": {
+    "slug": "appartement-verkopen-sint-gillis-2026",
+    "seo_title": "Appartement verkopen Sint-Gillis 2026: prijzen en kopers · Diamant Consult",
+    "description": "Appartement in Sint-Gillis: mediaanprijs € 288.500 in H1 2026, 71% van de kopers is alleenstaand. Prijzen, documenten en kosten om te verkopen.",
+    "h1": "Appartement verkopen in Sint-Gillis in 2026:<br><span style=\"color: var(--mute);\">prijzen, kopers, documenten.</span>",
+    "hero_sub": "Mediaanprijs, profiel van de kopers, documenten van de mede-eigendom en verkoopkosten: wat u moet weten voor u uw appartement in Sint-Gillis te koop zet.",
+    "breadcrumb": "Appartement verkopen in Sint-Gillis 2026",
+    "category": "Verkopersgids",
+    "image_alt": "Gevel van een bakstenen appartementsgebouw, appartement te koop in Sint-Gillis",
+    "card_title": "Appartement verkopen in Sint-Gillis in 2026: prijzen, kopers, documenten",
+    "card_excerpt": "Mediaanprijs van € 288.500 in H1 2026 en 71,1% alleenstaande kopers: wat de cijfers betekenen voor een verkoper in Sint-Gillis.",
+    "faq": [
+      {"q": "Hoeveel is een appartement in Sint-Gillis waard in 2026?", "a": "In het eerste semester van 2026 bedroeg de mediaanprijs van een appartement in Sint-Gillis € 288.500 (219 verkopen, -2,2% op een jaar), volgens Statbel. De helft van de verkopen lag tussen € 206.000 en € 405.000."},
+      {"q": "Wie koopt een appartement in Sint-Gillis?", "a": "Vooral alleenstaanden die al in Brussel wonen: 71,1% van de appartementen in Sint-Gillis wordt gekocht door alleenstaanden en 87,6% van de kopers woont al in Brussel (notaire.be, balans 2025)."},
+      {"q": "Welke documenten zijn nodig om een appartement in mede-eigendom te verkopen?", "a": "Een geldig EPB-certificaat, het bodemattest, de stedenbouwkundige inlichtingen, de notulen van de laatste drie algemene vergaderingen, de afrekeningen van de lasten en het reglement van mede-eigendom."},
+      {"q": "Wat kost de verkoop van een appartement met Diamant Consult?", "a": "2% excl. btw, alles inbegrepen, enkel te betalen bij verkoop: € 5.770 excl. btw voor een appartement verkocht aan € 288.500. Het eerste gesprek is gratis en vrijblijvend."}
+    ],
+    "body": "_tools/articles/vendre-appartement-saint-gilles-2026.nl.html",
+    "summary": [
+      "In het eerste semester van 2026 bedroeg de mediaanprijs van een appartement in Sint-Gillis € 288.500, voor 219 verkopen (-2,2% op een jaar).",
+      "De helft van de verkopen in Sint-Gillis lag tussen € 206.000 en € 405.000: het gemiddelde zegt weinig, het pand zelf telt meer.",
+      "In 2025 werd 71,1% van de appartementen in Sint-Gillis gekocht door alleenstaanden en woonde 87,6% van de kopers al in Brussel.",
+      "Met Diamant Consult kost de verkoop 2% excl. btw, alles inbegrepen: € 5.770 excl. btw voor een appartement van € 288.500."
+    ]
+  },
+  "sources": [
+    {"name": "Statbel · Prix de l'immobilier (1er semestre 2026, par commune)", "url": "https://statbel.fgov.be/fr/themes/construction-logement/prix-de-limmobilier"},
+    {"name": "notaire.be · L'immobilier à Bruxelles en 2025 (bilan des notaires, 04/02/2026)", "url": "https://www.notaire.be/actualites/limmobilier-bruxelles-en-2025"},
+    {"name": "notaire.be · Immobilier du 3e trimestre 2026 (baromètre des notaires, 13/10/2026)", "url": "https://www.notaire.be/actualites/immobilier-du-3e-trimestre-2026-le-marche-se-rafraichit-la-moyenne-des-prix-en-hausse"}
+  ]
+}
