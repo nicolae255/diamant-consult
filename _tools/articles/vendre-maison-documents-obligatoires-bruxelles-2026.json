@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-14",
+  "read_min": 6,
+  "image": "img/banque/bureau-documents.webp",
+  "sources": [
+    {
+      "name": "notaire.be · Vendre un bien (documents du vendeur à Bruxelles)",
+      "url": "https://www.notaire.be/immobilier/acheter-et-vendre-un-bien-immobilier/vendre-un-bien"
+    },
+    {
+      "name": "Bruxelles Environnement · L'attestation du sol",
+      "url": "https://environnement.brussels/thematiques/sols/lattestation-du-sol"
+    },
+    {
+      "name": "Bruxelles Environnement · Le certificat PEB d'un logement en Région bruxelloise",
+      "url": "https://environnement.brussels/citoyen/reglementation-et-inspection/obligations-et-autorisations/le-certificat-peb-dun-logement-en-region-bruxelloise"
+    }
+  ],
+  "fr": {
+    "slug": "vendre-maison-documents-obligatoires-bruxelles-2026",
+    "seo_title": "Documents pour vendre à Bruxelles 2026 : la liste complète · Diamant Consult",
+    "description": "Vendre à Bruxelles en 2026 : PEB (10 ans), attestation du sol, contrôle électrique, DIU. La liste des documents à réunir et le bon ordre pour ne pas bloquer la vente.",
+    "h1": "Documents pour vendre à Bruxelles 2026 :<br><span style=\"color: var(--mute);\">la liste à réunir avant la mise en vente.</span>",
+    "hero_sub": "PEB, attestation du sol, contrôle électrique, DIU : voici les papiers que le vendeur doit fournir à Bruxelles, quand les remettre et dans quel ordre les demander pour ne pas retarder le compromis.",
+    "breadcrumb": "Documents pour vendre à Bruxelles 2026",
+    "category": "Guide vendeur",
+    "image_alt": "Dossier de documents posé sur un bureau, préparation d'une vente immobilière à Bruxelles",
+    "card_title": "Documents pour vendre à Bruxelles en 2026 : la liste complète",
+    "card_excerpt": "PEB valable 10 ans, attestation du sol, contrôle électrique, DIU : les documents obligatoires pour vendre à Bruxelles et le bon ordre pour les demander.",
+    "summary": [
+      "Pour vendre à Bruxelles en 2026, il faut au minimum le titre de propriété, le certificat PEB, l'attestation du sol, le contrôle électrique, les renseignements urbanistiques et le DIU.",
+      "Le certificat PEB est obligatoire avant la mise en vente d'un logement de 18 m² ou plus, valable 10 ans, et son absence expose à une amende de 50 € à 62 500 €.",
+      "L'attestation du sol (Bruxelles Environnement) est obligatoire à chaque vente : valable indéfiniment en catégorie 1 ou 2, 1 an maximum dans les autres cas.",
+      "Un contrôle électrique négatif ne bloque pas la vente : l'acheteur dispose en principe de 18 mois pour remettre l'installation en ordre.",
+      "Pour un appartement, le syndic doit fournir les procès-verbaux des trois dernières années et les montants des fonds de roulement et de réserve."
+    ],
+    "faq": [
+      {
+        "q": "Quels documents faut-il pour vendre un bien à Bruxelles ?",
+        "a": "Le titre de propriété, le certificat PEB, l'attestation du sol, le procès-verbal de contrôle électrique, les renseignements urbanistiques et le DIU. Pour un appartement s'ajoutent les documents de copropriété, pour un bien loué le bail et l'état des lieux."
+      },
+      {
+        "q": "L'attestation du sol est-elle obligatoire à Bruxelles ?",
+        "a": "Oui, elle est obligatoire lors de toute cession d'un bien situé en Région bruxelloise. L'acheteur doit être informé avant la vente, au stade de l'offre ou du compromis."
+      },
+      {
+        "q": "Combien de temps le certificat PEB est-il valable à Bruxelles ?",
+        "a": "10 ans. Un certificat antérieur à 2017 est à mettre à jour, et la classe énergétique doit figurer dans l'annonce."
+      },
+      {
+        "q": "Que se passe-t-il si mon installation électrique n'est pas conforme ?",
+        "a": "La vente reste possible : l'acheteur dispose en principe de 18 mois pour la remettre en ordre, avec des frais en principe à charge du vendeur. Le résultat pèse souvent sur la négociation du prix."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-documents-obligatoires-bruxelles-2026.fr.html"
+  },
+  "en": {
+    "slug": "documents-needed-sell-property-brussels-2026",
+    "seo_title": "Documents needed to sell property in Brussels 2026: full list · Diamant Consult",
+    "description": "Selling in Brussels in 2026: EPC (10 years), soil certificate, electrical inspection, DIU. The documents to gather and the right order, so the sale isn't held up.",
+    "h1": "Documents needed to sell in Brussels 2026:<br><span style=\"color: var(--mute);\">the checklist before you list.</span>",
+    "hero_sub": "EPC, soil certificate, electrical inspection, DIU: here are the papers a seller must provide in Brussels, when to hand them over and in what order to request them so the compromis isn't delayed.",
+    "breadcrumb": "Documents to sell in Brussels 2026",
+    "category": "Seller guide",
+    "image_alt": "File of documents on a desk, preparing a property sale in Brussels",
+    "card_title": "Documents needed to sell property in Brussels in 2026: the full list",
+    "card_excerpt": "EPC valid 10 years, soil certificate, electrical inspection, DIU: the compulsory documents to sell in Brussels and the best order to request them.",
+    "summary": [
+      "To sell in Brussels in 2026 you need at least the title deed, the EPC (PEB) certificate, the soil certificate, the electrical inspection, planning information and the DIU.",
+      "The EPC is compulsory before marketing a dwelling of 18 m² or more, is valid for 10 years, and a missing certificate risks a fine of € 50 to € 62,500.",
+      "The soil certificate (Bruxelles Environnement) is compulsory for every sale: valid indefinitely for category 1 or 2, at most 1 year otherwise.",
+      "A negative electrical inspection does not block the sale: the buyer in principle has 18 months to bring the installation up to standard.",
+      "For an apartment, the syndic must supply the minutes of the last three years and the working and reserve fund amounts."
+    ],
+    "faq": [
+      {
+        "q": "Which documents do I need to sell a property in Brussels?",
+        "a": "The title deed, EPC certificate, soil certificate, electrical inspection report, planning information and the DIU. Apartments add the co-ownership documents, and let properties the lease and check-in report."
+      },
+      {
+        "q": "Is the soil certificate compulsory in Brussels?",
+        "a": "Yes, it is compulsory for every transfer of a property in the Brussels-Capital Region. The buyer must be informed before the sale, at offer or compromis stage."
+      },
+      {
+        "q": "How long is an EPC certificate valid in Brussels?",
+        "a": "10 years. A certificate issued before 2017 should be updated, and the energy class must appear in the advert."
+      },
+      {
+        "q": "What if my electrical installation does not comply?",
+        "a": "The sale can still go ahead: the buyer in principle has 18 months to bring it up to standard, with costs in principle on the seller. The result often weighs on price discussions."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-documents-obligatoires-bruxelles-2026.en.html"
+  },
+  "nl": {
+    "slug": "documenten-woning-verkopen-brussel-2026",
+    "seo_title": "Documenten woning verkopen Brussel 2026: volledige lijst · Diamant Consult",
+    "description": "Verkopen in Brussel in 2026: EPB (10 jaar), bodemattest, elektriciteitskeuring, PID. De documenten om te verzamelen en de juiste volgorde om de verkoop niet te vertragen.",
+    "h1": "Documenten woning verkopen Brussel 2026:<br><span style=\"color: var(--mute);\">de lijst vóór u uw woning aanbiedt.</span>",
+    "hero_sub": "EPB, bodemattest, elektriciteitskeuring, PID: dit zijn de papieren die een verkoper in Brussel moet bezorgen, wanneer en in welke volgorde u ze aanvraagt om het compromis niet te vertragen.",
+    "breadcrumb": "Documenten woning verkopen Brussel 2026",
+    "category": "Verkopersgids",
+    "image_alt": "Dossier met documenten op een bureau, voorbereiding van een vastgoedverkoop in Brussel",
+    "card_title": "Documenten om een woning in Brussel te verkopen in 2026: de volledige lijst",
+    "card_excerpt": "EPB 10 jaar geldig, bodemattest, elektriciteitskeuring, PID: de verplichte documenten om in Brussel te verkopen en de beste volgorde om ze aan te vragen.",
+    "summary": [
+      "Om in Brussel in 2026 te verkopen hebt u minstens de eigendomstitel, het EPB-certificaat, het bodemattest, de elektriciteitskeuring, stedenbouwkundige inlichtingen en het PID nodig.",
+      "Het EPB-certificaat is verplicht vóór de verkoop van een woning van 18 m² of meer, is 10 jaar geldig, en het ontbreken ervan kan een boete van € 50 tot € 62.500 kosten.",
+      "Het bodemattest (Leefmilieu Brussel) is bij elke verkoop verplicht: onbeperkt geldig voor categorie 1 of 2, anders maximaal 1 jaar.",
+      "Een negatieve elektriciteitskeuring blokkeert de verkoop niet: de koper heeft in principe 18 maanden om de installatie in orde te brengen.",
+      "Voor een appartement moet de syndicus de notulen van de laatste drie jaar en de bedragen van werkings- en reservefonds bezorgen."
+    ],
+    "faq": [
+      {
+        "q": "Welke documenten heb ik nodig om in Brussel te verkopen?",
+        "a": "De eigendomstitel, het EPB-certificaat, het bodemattest, het keuringsverslag van de elektrische installatie, stedenbouwkundige inlichtingen en het PID. Bij een appartement komen daar de documenten van de mede-eigendom bij, bij een verhuurd pand de huurovereenkomst en plaatsbeschrijving."
+      },
+      {
+        "q": "Is het bodemattest verplicht in Brussel?",
+        "a": "Ja, bij elke overdracht van een pand in het Brussels Hoofdstedelijk Gewest. De koper moet vóór de verkoop worden ingelicht, bij het bod of het compromis."
+      },
+      {
+        "q": "Hoelang is een EPB-certificaat geldig in Brussel?",
+        "a": "10 jaar. Een certificaat van vóór 2017 moet worden bijgewerkt, en de energieklasse moet in de advertentie staan."
+      },
+      {
+        "q": "Wat als mijn elektrische installatie niet conform is?",
+        "a": "De verkoop kan doorgaan: de koper heeft in principe 18 maanden om ze in orde te brengen, met kosten in principe voor de verkoper. Het resultaat weegt vaak op de prijsbespreking."
+      }
+    ],
+    "body": "_tools/articles/vendre-maison-documents-obligatoires-bruxelles-2026.nl.html"
+  }
+}
