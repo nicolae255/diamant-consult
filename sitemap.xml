@@ -2,17 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.diamantconsult.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bureau-documents.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/salon-appartement.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/delai-vente-cles.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bureau-documents.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/salon-appartement.webp</image:loc></image:image>
@@ -31,7 +32,6 @@
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/rue-brique-brume.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bruxelles-maison-du-roi.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/maisons-rangee-soleil.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/cuisine-equipee.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/certificat-peb-vente-immobiliere/</loc>
@@ -58,17 +58,18 @@
   </url>
   <url>
     <loc>https://www.diamantconsult.com/en/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bureau-documents.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/salon-appartement.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/en/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/maquette-maison-cles.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bureau-documents.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/salon-appartement.webp</image:loc></image:image>
@@ -87,7 +88,6 @@
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/rue-brique-brume.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bruxelles-maison-du-roi.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/maisons-rangee-soleil.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/butte-du-lion.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/en/brussels-property-market-2026/</loc>
@@ -171,6 +171,12 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.diamantconsult.com/en/sell-apartment-saint-josse-ten-noode-2026/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/en/sell-brussels-home-buy-elsewhere/</loc>
@@ -438,11 +444,11 @@
   </url>
   <url>
     <loc>https://www.diamantconsult.com/nl/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bureau-documents.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/salon-appartement.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/nl/appartement-verkopen-elsene-ukkel/</loc>
@@ -457,10 +463,17 @@
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://www.diamantconsult.com/nl/appartement-verkopen-sint-joost-ten-node-2026/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.diamantconsult.com/nl/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/maquette-maison-cles.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bureau-documents.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/salon-appartement.webp</image:loc></image:image>
@@ -479,7 +492,6 @@
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/rue-brique-brume.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/bruxelles-maison-du-roi.webp</image:loc></image:image>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/maisons-rangee-soleil.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.diamantconsult.com/img/banque/butte-du-lion.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/nl/contact/</loc>
@@ -842,6 +854,12 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeuble-brique.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.diamantconsult.com/vendre-appartement-saint-josse-2026/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.diamantconsult.com/img/banque/immeubles-colores.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.diamantconsult.com/vendre-auderghem/</loc>
