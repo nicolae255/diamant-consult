@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-21",
+  "read_min": 5,
+  "image": "img/banque/tirelire-epargne.webp",
+  "fr": {
+    "slug": "droits-enregistrement-vendre-bruxelles-2026",
+    "seo_title": "Droits d'enregistrement Bruxelles 2026 : seuil 600 000 € et vente · Diamant Consult",
+    "description": "Droits d'enregistrement à Bruxelles : 12,5 % avec abattement jusqu'à 600 000 €. Ce que ce seuil change pour le prix de vente de votre maison ou appartement.",
+    "h1": "Droits d'enregistrement à Bruxelles en 2026 :<br><span style=\"color: var(--mute);\">ce que le seuil de 600 000 € change pour votre vente</span>",
+    "hero_sub": "Vous ne payez pas les droits d'enregistrement quand vous vendez, mais votre acheteur oui, et le seuil de 600 000 € peut influencer la façon dont il compare votre bien. Voici comment en tenir compte pour fixer votre prix.",
+    "breadcrumb": "Droits d'enregistrement et vente à Bruxelles 2026",
+    "category": "Frais de vente",
+    "image_alt": "Tirelire et calculatrice, droits d'enregistrement et budget de l'acheteur à Bruxelles",
+    "card_title": "Droits d'enregistrement à Bruxelles en 2026 : le seuil de 600 000 € et votre prix de vente",
+    "card_excerpt": "12,5 % avec abattement sur les 200 000 premiers euros, mais seulement jusqu'à 600 000 € : ce que cela change pour le prix de votre maison ou appartement.",
+    "faq": [
+      {
+        "q": "Qui paie les droits d'enregistrement quand on vend un bien à Bruxelles ?",
+        "a": "C'est l'acheteur qui les paie, pas le vendeur. À Bruxelles, le taux est de 12,5 % du prix, avec un abattement sur les 200 000 premiers euros pour les acheteurs qui y ont droit."
+      },
+      {
+        "q": "Quel est le seuil de l'abattement à Bruxelles ?",
+        "a": "L'abattement ne s'applique que si le prix du bien ne dépasse pas 600 000 €. Au-delà, l'acheteur paie 12,5 % sur la totalité du prix, selon notaire.be."
+      },
+      {
+        "q": "Dois-je fixer mon prix de vente juste sous 600 000 € ?",
+        "a": "Non, le prix doit refléter les ventes comparables de votre quartier. Mais si votre bien vaut environ 600 000 €, le seuil mérite d'être discuté avant la mise en vente, par exemple lors du premier rendez-vous gratuit chez Diamant Consult."
+      },
+      {
+        "q": "Quels acheteurs bénéficient de l'abattement ?",
+        "a": "Les personnes physiques qui ne possèdent pas déjà entièrement un autre logement et qui font du bien leur résidence principale pendant au moins 5 ans. Les investisseurs n'y ont pas droit."
+      }
+    ],
+    "body": "_tools/articles/droits-enregistrement-vendre-bruxelles-2026.fr.html",
+    "summary": [
+      "À Bruxelles, les droits d'enregistrement sont de 12,5 % du prix d'achat et sont payés par l'acheteur, pas par le vendeur.",
+      "L'abattement exonère les 200 000 premiers euros (économie maximale de 25 000 €), mais seulement si le prix du bien ne dépasse pas 600 000 €.",
+      "Au 3e trimestre 2026, le prix moyen d'une maison à Bruxelles est de 609 227 €, juste au-dessus du seuil, contre 301 666 € pour un appartement.",
+      "Pour une maison proche de 600 000 €, le seuil mérite d'être discuté avant de fixer le prix de mise en vente."
+    ]
+  },
+  "en": {
+    "slug": "registration-duties-sellers-brussels-2026",
+    "seo_title": "Registration duties Brussels 2026: €600,000 threshold and selling · Diamant Consult",
+    "description": "Registration duties in Brussels: 12.5% with an abatement up to €600,000. What this threshold means for the asking price of your house or apartment.",
+    "h1": "Registration duties in Brussels in 2026:<br><span style=\"color: var(--mute);\">what the €600,000 threshold means for your sale</span>",
+    "hero_sub": "You do not pay registration duties when you sell, but your buyer does, and the €600,000 threshold can change how they compare your property. Here is how to take it into account when setting your price.",
+    "breadcrumb": "Registration duties and selling in Brussels 2026",
+    "category": "Selling costs",
+    "image_alt": "Piggy bank and calculator, registration duties and the buyer's budget in Brussels",
+    "card_title": "Registration duties in Brussels in 2026: the €600,000 threshold and your asking price",
+    "card_excerpt": "12.5% with an abatement on the first €200,000, but only up to €600,000: what this means for the price of your house or apartment.",
+    "faq": [
+      {
+        "q": "Who pays registration duties when you sell a property in Brussels?",
+        "a": "The buyer pays them, not the seller. In Brussels the rate is 12.5% of the price, with an abatement on the first €200,000 for buyers who qualify."
+      },
+      {
+        "q": "What is the abatement threshold in Brussels?",
+        "a": "The abatement only applies if the property price does not exceed €600,000. Above that, the buyer pays 12.5% on the whole price, according to notaire.be."
+      },
+      {
+        "q": "Should I price my property just under €600,000?",
+        "a": "No, the price should reflect comparable sales in your neighbourhood. But if your property is worth around €600,000, the threshold is worth discussing before listing, for example at the free first meeting with Diamant Consult."
+      },
+      {
+        "q": "Which buyers benefit from the abatement?",
+        "a": "Private individuals who do not already fully own another home and who make the property their main residence for at least 5 years. Investors do not qualify."
+      }
+    ],
+    "body": "_tools/articles/droits-enregistrement-vendre-bruxelles-2026.en.html",
+    "summary": [
+      "In Brussels, registration duties are 12.5% of the purchase price and are paid by the buyer, not the seller.",
+      "The abatement exempts the first €200,000 (a maximum saving of €25,000), but only if the property price does not exceed €600,000.",
+      "In Q3 2026 the average house price in Brussels is €609,227, just above the threshold, against €301,666 for an apartment.",
+      "For a house priced near €600,000, the threshold is worth discussing before setting the asking price."
+    ]
+  },
+  "nl": {
+    "slug": "registratierechten-verkopen-brussel-2026",
+    "seo_title": "Registratierechten Brussel 2026: grens € 600.000 en verkopen · Diamant Consult",
+    "description": "Registratierechten in Brussel: 12,5% met abattement tot € 600.000. Wat die grens betekent voor de vraagprijs van uw huis of appartement.",
+    "h1": "Registratierechten in Brussel in 2026:<br><span style=\"color: var(--mute);\">wat de grens van € 600.000 betekent voor uw verkoop</span>",
+    "hero_sub": "U betaalt geen registratierechten als u verkoopt, maar uw koper wel, en de grens van € 600.000 kan beïnvloeden hoe hij uw woning vergelijkt. Zo houdt u er rekening mee bij het bepalen van uw prijs.",
+    "breadcrumb": "Registratierechten en verkopen in Brussel 2026",
+    "category": "Verkoopkosten",
+    "image_alt": "Spaarvarken en rekenmachine, registratierechten en budget van de koper in Brussel",
+    "card_title": "Registratierechten in Brussel in 2026: de grens van € 600.000 en uw vraagprijs",
+    "card_excerpt": "12,5% met abattement op de eerste € 200.000, maar enkel tot € 600.000: wat dit betekent voor de prijs van uw huis of appartement.",
+    "faq": [
+      {
+        "q": "Wie betaalt de registratierechten bij de verkoop van een woning in Brussel?",
+        "a": "De koper betaalt ze, niet de verkoper. In Brussel bedraagt het tarief 12,5% van de prijs, met een abattement op de eerste € 200.000 voor kopers die er recht op hebben."
+      },
+      {
+        "q": "Wat is de grens voor het abattement in Brussel?",
+        "a": "Het abattement geldt enkel als de prijs van de woning niet hoger is dan € 600.000. Daarboven betaalt de koper 12,5% op de volledige prijs, volgens notaire.be."
+      },
+      {
+        "q": "Moet ik mijn vraagprijs net onder € 600.000 leggen?",
+        "a": "Nee, de prijs moet de vergelijkbare verkopen in uw wijk weerspiegelen. Maar is uw woning ongeveer € 600.000 waard, dan loont het de grens te bespreken voor de verkoop, bijvoorbeeld tijdens de gratis eerste afspraak bij Diamant Consult."
+      },
+      {
+        "q": "Welke kopers genieten van het abattement?",
+        "a": "Natuurlijke personen die nog geen andere woning volledig bezitten en van het pand minstens 5 jaar hun hoofdverblijfplaats maken. Beleggers komen niet in aanmerking."
+      }
+    ],
+    "body": "_tools/articles/droits-enregistrement-vendre-bruxelles-2026.nl.html",
+    "summary": [
+      "In Brussel bedragen de registratierechten 12,5% van de aankoopprijs en ze worden betaald door de koper, niet door de verkoper.",
+      "Het abattement stelt de eerste € 200.000 vrij (maximale besparing van € 25.000), maar enkel als de prijs van de woning niet hoger is dan € 600.000.",
+      "In het derde kwartaal van 2026 bedraagt de gemiddelde huizenprijs in Brussel € 609.227, net boven de grens, tegenover € 301.666 voor een appartement.",
+      "Voor een huis rond € 600.000 loont het de grens te bespreken voor de vraagprijs bepaald wordt."
+    ]
+  },
+  "sources": [
+    {
+      "name": "notaire.be · Droits d'enregistrement, réduction et abattement à Bruxelles",
+      "url": "https://www.notaire.be/immobilier/acheter-et-vendre-un-bien-immobilier/les-frais-lies-lachat/droits-denregistrement-reduction-et-abattement-bruxelles"
+    },
+    {
+      "name": "notaire.be · Immobilier du 3e trimestre 2026 (baromètre, 13/10/2026)",
+      "url": "https://www.notaire.be/actualites/immobilier-du-3e-trimestre-2026-le-marche-se-rafraichit-la-moyenne-des-prix-en-hausse"
+    }
+  ]
+}
