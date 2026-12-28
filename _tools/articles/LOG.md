@@ -24,3 +24,4 @@
 - 2026-12-17 · /vendre-appartement-saint-josse-2026/ · /en/sell-apartment-saint-josse-ten-noode-2026/ · /nl/appartement-verkopen-sint-joost-ten-node-2026/ · commune · Saint-Josse-ten-Noode (appartements) · notaire.be bilan Bruxelles 2025, baromètre T3 2026
 - 2026-12-21 · /droits-enregistrement-vendre-bruxelles-2026/ · /en/registration-duties-sellers-brussels-2026/ · /nl/registratierechten-verkopen-brussel-2026/ · costs · droits d'enregistrement, seuil 600 000 € (côté acheteur) · notaire.be (abattement Bruxelles, baromètre T3 2026)
 - 2026-12-24 · /vendre-maison-uccle-2026/ · /en/sell-house-uccle-2026/ · /nl/huis-verkopen-ukkel-2026/ · commune · Uccle (maisons) · notaire.be bilan Bruxelles 2025, baromètre T3 2026
+- 2026-12-28 · /prix-median-maison-bruxelles-2026/ · /en/median-house-price-brussels-2026/ · /nl/mediane-huizenprijs-brussel-2026/ · news · prix médian Statbel T3 2026 vs moyenne notaires · La Libre/Statbel 22/12/2026, notaire.be

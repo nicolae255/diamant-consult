@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-28",
+  "read_min": 5,
+  "image": "img/banque/bruxelles-hotel-de-ville.webp",
+  "sources": [
+    {
+      "name": "La Libre · Les prix de l'immobilier toujours en hausse au troisième trimestre (Statbel, 22/12/2026)",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/les-prix-de-limmobilier-toujours-en-hausse-au-troisieme-trimestre-EUE7E6W7IZF6FKYJXEHDY2XHIM/"
+    },
+    {
+      "name": "notaire.be · Immobilier du 3e trimestre 2026 (13/10/2026)",
+      "url": "https://www.notaire.be/actualites/immobilier-du-3e-trimestre-2026-le-marche-se-rafraichit-la-moyenne-des-prix-en-hausse"
+    },
+    {
+      "name": "notaire.be · L'immobilier à Bruxelles en 2025",
+      "url": "https://www.notaire.be/actualites/limmobilier-bruxelles-en-2025"
+    }
+  ],
+  "fr": {
+    "slug": "prix-median-maison-bruxelles-2026",
+    "seo_title": "Prix médian maison Bruxelles 2026 : 530 000 € (Statbel) · Diamant Consult",
+    "description": "Prix médian d'une maison à Bruxelles au T3 2026 : 530 000 € (+1 %) selon Statbel. Médiane ou moyenne, ce que cela change pour fixer votre prix de vente.",
+    "h1": "Prix médian d'une maison à Bruxelles en 2026 :<br><span style=\"color: var(--mute);\">que valent les chiffres de Statbel ?</span>",
+    "hero_sub": "Statbel a publié le 22 décembre 2026 les prix médians du 3e trimestre. Voici ce qu'ils disent du marché bruxellois, pourquoi ils diffèrent des chiffres des notaires et comment les utiliser si vous voulez vendre.",
+    "breadcrumb": "Prix médian maison Bruxelles 2026",
+    "category": "Marché local",
+    "image_alt": "Hôtel de Ville de Bruxelles, prix de l'immobilier à Bruxelles en 2026",
+    "card_title": "Prix médian d'une maison à Bruxelles en 2026 : 530 000 € selon Statbel",
+    "card_excerpt": "Maisons fermées à 530 000 € (+1 %), appartements à 279 000 € (+2,2 %) : médiane ou moyenne, ce que les chiffres de fin 2026 changent pour les vendeurs.",
+    "summary": [
+      "Au 3e trimestre 2026, le prix médian d'une maison fermée ou demi-fermée à Bruxelles est de 530 000 € (+1 %), d'après Statbel.",
+      "Une maison ouverte à Bruxelles se vend à 1,1 million € en médiane (-1,1 %) et un appartement à 279 000 € (+2,2 %).",
+      "Les notaires parlent d'un prix moyen de 609 227 € pour une maison : moyenne et médiane ne mesurent pas la même chose.",
+      "Sur 530 000 €, une commission de 2 % HTVA représente 10 600 € HTVA, contre 18 550 € HTVA à 3,5 %."
+    ],
+    "faq": [
+      {
+        "q": "Quel est le prix médian d'une maison à Bruxelles en 2026 ?",
+        "a": "Au 3e trimestre 2026, Statbel indique 530 000 € pour une maison fermée ou demi-fermée (+1 %) et 1,1 million € pour une maison ouverte (-1,1 %) à Bruxelles."
+      },
+      {
+        "q": "Quelle différence entre prix médian et prix moyen ?",
+        "a": "La médiane est le prix du milieu : la moitié des biens se vend moins cher, l'autre moitié plus cher. La moyenne est tirée vers le haut par les biens très chers, ce qui explique les 609 227 € des notaires pour une maison bruxelloise."
+      },
+      {
+        "q": "Quel prix médian pour un appartement à Bruxelles ?",
+        "a": "Statbel indique 279 000 € au 3e trimestre 2026 (+2,2 %), contre 264 000 € pour la Belgique."
+      },
+      {
+        "q": "Puis-je me baser sur ces chiffres pour fixer mon prix de vente ?",
+        "a": "Ils donnent un repère régional, pas la valeur de votre bien : commune, quartier, état, PEB et ventes comparables comptent davantage. Le premier rendez-vous avec Diamant Consult est gratuit et sans engagement : nous y fixons ensemble le prix de mise en vente."
+      }
+    ],
+    "body": "_tools/articles/prix-median-maison-bruxelles-2026.fr.html"
+  },
+  "en": {
+    "slug": "median-house-price-brussels-2026",
+    "seo_title": "Median house price Brussels 2026: €530,000 (Statbel) · Diamant Consult",
+    "description": "Median house price in Brussels in Q3 2026: €530,000 (+1%) per Statbel. Median or average, and what it means for setting your asking price as a seller.",
+    "h1": "Median house price in Brussels 2026:<br><span style=\"color: var(--mute);\">what do the Statbel figures mean?</span>",
+    "hero_sub": "Statbel published its Q3 median prices on 22 December 2026. Here is what they say about the Brussels market, why they differ from the notaries' figures and how to use them if you want to sell.",
+    "breadcrumb": "Median house price Brussels 2026",
+    "category": "Local market",
+    "image_alt": "Brussels City Hall, Brussels property prices in 2026",
+    "card_title": "Median house price in Brussels 2026: €530,000 according to Statbel",
+    "card_excerpt": "Terraced houses at €530,000 (+1%), apartments at €279,000 (+2.2%): median or average, what the end-2026 figures mean for sellers.",
+    "summary": [
+      "In Q3 2026, the median price of a terraced or semi-detached house in Brussels is €530,000 (+1%), according to Statbel.",
+      "A detached house in Brussels has a median price of €1.1 million (-1.1%) and an apartment €279,000 (+2.2%).",
+      "The notaries report an average house price of €609,227: an average and a median do not measure the same thing.",
+      "On €530,000, a 2% excl. VAT commission is €10,600 excl. VAT, against €18,550 excl. VAT at 3.5%."
+    ],
+    "faq": [
+      {
+        "q": "What is the median house price in Brussels in 2026?",
+        "a": "In Q3 2026, Statbel reports €530,000 for a terraced or semi-detached house (+1%) and €1.1 million for a detached house (-1.1%) in Brussels."
+      },
+      {
+        "q": "What is the difference between the median and the average price?",
+        "a": "The median is the middle price: half of properties sell for less, half for more. The average is pulled up by very expensive properties, which explains the notaries' €609,227 for a Brussels house."
+      },
+      {
+        "q": "What is the median apartment price in Brussels?",
+        "a": "Statbel reports €279,000 in Q3 2026 (+2.2%), against €264,000 for Belgium."
+      },
+      {
+        "q": "Can I use these figures to set my asking price?",
+        "a": "They give a regional benchmark, not the value of your property: municipality, neighbourhood, condition, EPC and comparable sales matter more. The first meeting with Diamant Consult is free and without obligation: that is where we set the asking price together."
+      }
+    ],
+    "body": "_tools/articles/prix-median-maison-bruxelles-2026.en.html"
+  },
+  "nl": {
+    "slug": "mediane-huizenprijs-brussel-2026",
+    "seo_title": "Mediane huizenprijs Brussel 2026: € 530.000 (Statbel) · Diamant Consult",
+    "description": "Mediane huizenprijs in Brussel in Q3 2026: € 530.000 (+1%) volgens Statbel. Mediaan of gemiddelde, en wat het betekent voor uw vraagprijs als verkoper.",
+    "h1": "Mediane huizenprijs in Brussel 2026:<br><span style=\"color: var(--mute);\">wat zeggen de cijfers van Statbel?</span>",
+    "hero_sub": "Statbel publiceerde op 22 december 2026 de mediane prijzen van het derde kwartaal. Dit zeggen ze over de Brusselse markt, waarom ze afwijken van de notariscijfers en hoe u ze gebruikt als u wilt verkopen.",
+    "breadcrumb": "Mediane huizenprijs Brussel 2026",
+    "category": "Lokale markt",
+    "image_alt": "Stadhuis van Brussel, vastgoedprijzen in Brussel in 2026",
+    "card_title": "Mediane huizenprijs in Brussel 2026: € 530.000 volgens Statbel",
+    "card_excerpt": "Gesloten woningen aan € 530.000 (+1%), appartementen aan € 279.000 (+2,2%): mediaan of gemiddelde, wat de cijfers van eind 2026 betekenen voor verkopers.",
+    "summary": [
+      "In het derde kwartaal van 2026 bedraagt de mediane prijs van een gesloten of halfopen woning in Brussel € 530.000 (+1%), volgens Statbel.",
+      "Een open bebouwing in Brussel kost mediaan € 1,1 miljoen (-1,1%) en een appartement € 279.000 (+2,2%).",
+      "De notarissen melden een gemiddelde huizenprijs van € 609.227: een gemiddelde en een mediaan meten niet hetzelfde.",
+      "Op € 530.000 bedraagt een commissie van 2% excl. btw € 10.600 excl. btw, tegenover € 18.550 excl. btw bij 3,5%."
+    ],
+    "faq": [
+      {
+        "q": "Wat is de mediane huizenprijs in Brussel in 2026?",
+        "a": "In het derde kwartaal van 2026 meldt Statbel € 530.000 voor een gesloten of halfopen woning (+1%) en € 1,1 miljoen voor een open bebouwing (-1,1%) in Brussel."
+      },
+      {
+        "q": "Wat is het verschil tussen mediane en gemiddelde prijs?",
+        "a": "De mediaan is de middelste prijs: de helft van de woningen verkoopt goedkoper, de andere helft duurder. Het gemiddelde wordt omhoog getrokken door zeer dure woningen, wat de € 609.227 van de notarissen voor een Brussels huis verklaart."
+      },
+      {
+        "q": "Wat is de mediane prijs van een appartement in Brussel?",
+        "a": "Statbel meldt € 279.000 in het derde kwartaal van 2026 (+2,2%), tegenover € 264.000 voor België."
+      },
+      {
+        "q": "Kan ik op deze cijfers mijn vraagprijs baseren?",
+        "a": "Ze geven een regionale maatstaf, niet de waarde van uw woning: gemeente, wijk, staat, EPB-attest en vergelijkbare verkopen wegen zwaarder. De eerste afspraak met Diamant Consult is gratis en vrijblijvend: daar bepalen we samen de vraagprijs."
+      }
+    ],
+    "body": "_tools/articles/prix-median-maison-bruxelles-2026.nl.html"
+  }
+}
